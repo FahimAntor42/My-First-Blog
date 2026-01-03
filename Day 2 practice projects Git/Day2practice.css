@@ -1,0 +1,56 @@
+p {
+    background-color: lightblue;
+    
+}
+
+ul {
+    list-style-type: square;
+    color: darkblue;
+    border: 2px solid blue;
+    border-radius: 8px;
+    padding: 15px;
+    width: 250px;
+    list-style-position: inside;
+
+}
+
+ol {
+    border: 2px solid green;
+    border-radius: 8px;
+    padding: 15px;
+    width: 250px;
+    list-style-position: inside;
+}
+
+.Gig {
+     font-size: 25px;
+     color: hotpink;
+}
+
+.Giga {
+    font-size: 25px;
+    color: blue
+}
+
+  #Hot {
+    color: goldenrod;
+    text-decoration: underline;
+    text-decoration-color: red;
+    text-underline-offset: 4px;
+    text-align: center;
+  } 
+
+img {
+    height: 400px;
+    width: 400px;
+    border: 5px solid black;
+    border-radius: 20px;
+    box-shadow: 10px 10px 5px grey;
+
+    
+}
+
+.pic {
+    text-align: center;
+
+}
